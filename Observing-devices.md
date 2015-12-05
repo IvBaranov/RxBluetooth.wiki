@@ -1,3 +1,5 @@
+To start discovering devices, call `rxBluetooth.startDiscovery()`. The process is asynchronous and the method will immediately return with a boolean indicating whether discovery has successfully started.
+
 Getting devices found while discovering:
 
 ```java
