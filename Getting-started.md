@@ -1,8 +1,8 @@
-1. Download
+1. Download.
 
-```groovy
-compile 'com.github.ivbaranov:rxbluetooth:0.0.5'
-```
+    ```groovy
+    compile 'com.github.ivbaranov:rxbluetooth:0.0.5'
+    ```
 Snapshots of the development version are available in [Sonatype's `snapshots` repository][snapshots].
 
 2. Declare permissions:
@@ -14,7 +14,7 @@ Snapshots of the development version are available in [Sonatype's `snapshots` re
 
 3. Create `RxBluetooth` instance.
 
-4. Check if bluetooth is currently enabled and ready for use
+4. Check if bluetooth is currently enabled and ready for use.
    ```java
    if  (!rxBluetooth.isBluetoothAvailable()) {
       // to enable blutooth via startActivityForResult()
@@ -23,7 +23,7 @@ Snapshots of the development version are available in [Sonatype's `snapshots` re
    ```
 
 5. Have fun.
-6. Make sure you are unsubscribing and stopping discovery `OnDestroy()`
+6. Make sure you are unsubscribing and stopping discovery `OnDestroy()`.
 
    ```java
    if (rxBluetooth != null) {
