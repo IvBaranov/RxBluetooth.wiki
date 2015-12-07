@@ -5,7 +5,7 @@ Getting devices found while discovering:
 ```java
 rxBluetooth.observeDevices()
       .observeOn(AndroidSchedulers.mainThread())
-      .subscribeOn(Schedulers.io())
+      .subscribeOn(Schedulers.computation())
       .subscribe(new Action1<BluetoothDevice>() {
         @Override public void call(BluetoothDevice bluetoothDevice) {
           //
