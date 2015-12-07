@@ -5,7 +5,7 @@ To observe discovery 'started' state:
 ```java
 rxBluetooth.observeDiscovery()
       .observeOn(AndroidSchedulers.mainThread())
-      .subscribeOn(Schedulers.io())
+      .subscribeOn(Schedulers.computation())
       .filter(Action.isEqualTo(BluetoothAdapter.ACTION_DISCOVERY_STARTED))
       .subscribe(new Action1<String>() {
         @Override public void call(String action) {
@@ -21,7 +21,7 @@ To observe both discovery states:
 ```java
 rxBluetooth.observeDiscovery()
       .observeOn(AndroidSchedulers.mainThread())
-      .subscribeOn(Schedulers.io())
+      .subscribeOn(Schedulers.computation())
       .subscribe(new Action1<String>() {
         @Override public void call(String action) {
           // if (action.equals(BluetoothAdapter.ACTION_DISCOVERY_STARTED)) { 
