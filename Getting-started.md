@@ -1,7 +1,7 @@
 1. Download.
 
     ```groovy
-    compile 'com.github.ivbaranov:rxbluetooth:0.0.5'
+    compile 'com.github.ivbaranov:rxbluetooth:0.1.6'
     ```
 Snapshots of the development version are available in [Sonatype's `snapshots` repository][snapshots].
 
