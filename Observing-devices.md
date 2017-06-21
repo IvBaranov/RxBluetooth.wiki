@@ -4,12 +4,12 @@ Getting devices found while discovering:
 
 ```java
 rxBluetooth.observeDevices()
-      .observeOn(AndroidSchedulers.mainThread())
-      .subscribeOn(Schedulers.computation())
-      .subscribe(new Action1<BluetoothDevice>() {
-        @Override public void call(BluetoothDevice bluetoothDevice) {
-          //
-        }
-      });
+    .observeOn(AndroidSchedulers.mainThread())
+    .subscribeOn(Schedulers.computation())
+    .subscribe(new Consumer<BluetoothDevice>() {
+      @Override public void accept(@NonNull BluetoothDevice bluetoothDevice) throws Exception {
+        //
+      }
+    }));
 ```
 
