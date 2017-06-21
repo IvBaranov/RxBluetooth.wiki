@@ -8,14 +8,14 @@ To observe single scan mode:
 
 ```java
 rxBluetooth.observeScanMode()
-      .observeOn(AndroidSchedulers.mainThread())
-      .subscribeOn(Schedulers.computation())
-      .filter(Action.isEqualTo(BluetoothAdapter.SCAN_MODE_CONNECTABLE_DISCOVERABLE))
-      .subscribe(new Action1<Integer>() {
-        @Override public void call(Integer scanMode) {
-          //
-        }
-      });
+    .observeOn(AndroidSchedulers.mainThread())
+    .subscribeOn(Schedulers.computation())
+    .filter(BtPredicate.in(BluetoothAdapter.SCAN_MODE_CONNECTABLE_DISCOVERABLE))
+    .subscribe(new Consumer<Integer>() {
+    @Override public void accept(Integer integer) throws Exception {
+      //
+    }
+    });
 ```
 
 You can observe single or multiple scan modes:
@@ -29,11 +29,11 @@ To observe all scan modes:
 
 ```java
 rxBluetooth.observeScanMode()
-      .observeOn(AndroidSchedulers.mainThread())
-      .subscribeOn(Schedulers.computation())
-      .subscribe(new Action1<Integer>() {
-        @Override public void call(Integer scanMode) {
-          //switch (scanMode) {
-        }
-      });
+    .observeOn(AndroidSchedulers.mainThread())
+    .subscribeOn(Schedulers.computation())
+    .subscribe(new Consumer<Integer>() {
+    @Override public void accept(Integer integer) throws Exception {
+        //switch (scanMode) { }
+    }
+    });
 ```
