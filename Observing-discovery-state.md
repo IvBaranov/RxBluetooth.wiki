@@ -3,7 +3,6 @@ To start discovering devices, call `rxBluetooth.startDiscovery()`. The process i
 To observe discovery 'started' state:
 
 ```java
-```java
 rxBluetooth.observeDiscovery()
     .observeOn(AndroidSchedulers.mainThread())
     .subscribeOn(Schedulers.computation())
@@ -13,7 +12,6 @@ rxBluetooth.observeDiscovery()
         //
       }
     });
-```
 ```
 
 Discovery state can be `BluetoothAdapter.ACTION_DISCOVERY_STARTED` or `BluetoothAdapter.ACTION_DISCOVERY_FINISHED`.
