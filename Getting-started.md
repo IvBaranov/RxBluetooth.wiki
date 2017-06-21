@@ -1,7 +1,7 @@
 1. Download.
 
     ```groovy
-    compile 'com.github.ivbaranov:rxbluetooth:0.1.6'
+    compile 'com.github.ivbaranov:rxbluetooth2:2.0.0-SNAPSHOT'
     ```
 1. Declare permissions:
    ```xml
