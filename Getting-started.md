@@ -1,7 +1,7 @@
 1. Download.
 
     ```groovy
-    compile 'com.github.ivbaranov:rxbluetooth2:2.0.0-SNAPSHOT'
+    compile 'com.github.ivbaranov:rxbluetooth2:2.0.0'
     ```
 2. Create `RxBluetooth` instance.
    ```java
